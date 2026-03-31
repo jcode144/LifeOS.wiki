@@ -9,3 +9,11 @@ Welcome to the LifeOS wiki!
 * [Backend Services](https://github.com/jcode144/LifeOS/wiki/Backend-Services)
 
 ## Overview
+
+### Purpose
+
+### Description
+
+### Main Features
+
+### Technologies used
