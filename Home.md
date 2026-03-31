@@ -1,7 +1,7 @@
 Welcome to the LifeOS wiki!
 
 ## Table of Contents
-* Overview
+* [Overview]
 * Architecture
 * UX Flow
 * Database Schema
