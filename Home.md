@@ -1,3 +1,5 @@
+<img width="300" height="105" alt="LifeOS logo" src="https://github.com/user-attachments/assets/9eb27918-f2c8-467b-87c2-fb9449ffc133" />
+
 Welcome to the LifeOS wiki!
 
 ## Table of Contents
