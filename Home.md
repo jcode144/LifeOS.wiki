@@ -11,9 +11,13 @@ Welcome to the LifeOS wiki!
 ## Overview
 
 ### Purpose
-
+The purpose of this project is to develop an app that can be used to manage a user's tasks, habits, and potentially other aspects of the user's life. The idea of the app is to give the user the ability to manage their life responsibilities and tasks in one place, as opposed to managing these responsibilities across different platforms and services. The app will also provide notifications/reminders and progress metrics to keep the user engaged.
 ### Description
-
+LifeOS is an app that will allow users to manage their tasks, habits, and (in the future) other responsibilities all in one place.
 ### Main Features
-
+The app's core features (as of writing this page) are as follows:
+* Dashboard that shows the user an AI-generated message. In the future, the AI will pull information from the user's tasks, habits, and progress to give them a more personalized overview
+* Ability to create tasks and set them as complete. The user can set a due date for the tasks and the task card color will conditionally change based on the completion status
+* Ability to create daily habits and mark them as complete
 ### Technologies used
+The main technologies used in this project are Flutterflow, Firebase, and Google Gemini.
