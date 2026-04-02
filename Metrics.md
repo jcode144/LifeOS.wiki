@@ -1,5 +1,4 @@
-[Heart Framework][id]
-[id]: https://docs.google.com/presentation/d/1UNMpa46GYfoUQghHTcHfi7cyNXX8xTqsGqum7ubgU2M/edit?slide=id.gc8216bd24_20_0#slide=id.gc8216bd24_20_0
+[LifeOS Heart Framework](https://docs.google.com/presentation/d/1UNMpa46GYfoUQghHTcHfi7cyNXX8xTqsGqum7ubgU2M/edit?usp=sharing)
 
 ---
 
