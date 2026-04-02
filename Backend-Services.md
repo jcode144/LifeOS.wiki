@@ -47,6 +47,7 @@ These rules are set through FlutterFlow and Firebase.
 ### SignUp Text or Button
 
 This A/B Test involves changing the text on the login screen from text to a button.
+
 <img width="220" height="481" alt="Login_current" src="https://github.com/user-attachments/assets/f7fb839d-266f-44cb-9a7d-c43c2abb6b2d" />
 <img width="221" height="480" alt="Login_abtest" src="https://github.com/user-attachments/assets/27abed39-7b57-4a7d-9447-854b4aa35de1" />
 
