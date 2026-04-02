@@ -12,14 +12,14 @@ The Gemini API is used to give an AI summary of what tasks and habits need to be
 Request Format:
 
 - Header:
-  - User-Agent: ```{app name} - Android - {app version} - {app URL}```
+  - ```User-Agent```: ```{app name} - Android - {app version} - {app URL}```
 - Parameters:
-  - key: A string representing your API key used to authenticate requests.
+  - ```key```: A string representing your API key used to authenticate requests.
 
 Response Format:
 
 - The API returns a JSON object containing generated responses and metadata. Below is a partial example focusing on the data used by the app:
-
+```
 {
   "candidates": [
     {
@@ -50,17 +50,17 @@ Response Format:
   "modelVersion": "gemini-2.5-flash",
   "responseId": "wsTNaZn9H8y11MkPosmRqAU"
 }
-
+```
 ---
 
 ### API Endpoint
 
 Method: POST
-Base URL: https://generativelanguage.googleapis.com
-Path: /v1beta/models/gemini-2.5-flash:generateContent
-Query Parameter: ?key={API_KEY} (used for authentication)
-Method: POST
-Full URL: https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}
+Base URL: ```https://generativelanguage.googleapis.com```
+Path: ```/v1beta/models/gemini-2.5-flash:generateContent```
+Query Parameter: ```?key={API_KEY} (used for authentication)```
+Method: ```POST```
+Full URL: ```https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}```
 
 ---
 
