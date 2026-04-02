@@ -62,4 +62,4 @@ Remote Configuration is used to implement the SignUp Text or Button A/B Test.
 
 Through Remote Configuration, we get a value that is either set to "True" or "False".
 
-If it is set to True, the text shows. Otherwise, the button shows.
+If it is set to True, the text widget shows, and the button widget is hidden. Otherwise, the button widget shows, and the text widget is hidden.
