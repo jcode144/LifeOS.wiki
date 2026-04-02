@@ -12,7 +12,7 @@ The Gemini API is used to give an AI summary of what tasks and habits need to be
 Request Format:
 
 - Header:
-  - User-Agent: {app name} - Android - {app version} - {app URL}
+  - User-Agent: ```{app name} - Android - {app version} - {app URL}```
 - Parameters:
   - key: A string representing your API key used to authenticate requests.
 
