@@ -6,7 +6,7 @@ The document details the configuration and usage of the backend services used in
 
 ## Authentication
 
-### Purpose: Configures and manages authentication in the app.
+Purpose: Configures and manages authentication in the app.
 
 ### Authentication Usage
 
