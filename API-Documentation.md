@@ -57,9 +57,13 @@ Response Format:
 
 Method: POST
 Base URL: ```https://generativelanguage.googleapis.com```
+
 Path: ```/v1beta/models/gemini-2.5-flash:generateContent```
+
 Query Parameter: ```?key={API_KEY} (used for authentication)```
+
 Method: ```POST```
+
 Full URL: ```https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={API_KEY}```
 
 ---
