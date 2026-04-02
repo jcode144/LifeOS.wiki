@@ -24,9 +24,14 @@ No Cloud Functions are currently in use.
 ---
 
 ## Database Security
+
 These rules are set through FlutterFlow and Firebase.
 
-For
+### Collections with their rules
+
+```users```: Only tagged users can create, read, and write. No one can delete.
+
+```tasks``` and ```habits```: Only tagged users can create, read, write, and delete.
 
 
 ---
