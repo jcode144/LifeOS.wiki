@@ -1,4 +1,6 @@
 [LifeOS Heart Framework](https://docs.google.com/presentation/d/1UNMpa46GYfoUQghHTcHfi7cyNXX8xTqsGqum7ubgU2M/edit?usp=sharing)
+<img width="1100" height="800" alt="HEART Framework (1)" src="https://github.com/user-attachments/assets/5eb251b6-7c72-48f0-b45f-ef1a519d4404" />
+
 
 ---
 
