@@ -33,13 +33,6 @@ These rules are set through FlutterFlow and Firebase.
 
 ```tasks``` and ```habits```: Only tagged users can create, read, write, and delete.
 
-
----
-
-## Metrics/Analytics
-
-
-
 ---
 
 ## A/B Testing
@@ -47,6 +40,8 @@ These rules are set through FlutterFlow and Firebase.
 ### SignUp Text or Button
 
 This A/B Test involves changing the navigation to the account creation screen on the login screen from text to a button.
+
+The test is distributed to 50% of users.
 
 <img width="220" height="481" alt="Login_current" src="https://github.com/user-attachments/assets/f7fb839d-266f-44cb-9a7d-c43c2abb6b2d" />
 <img width="221" height="480" alt="Login_abtest" src="https://github.com/user-attachments/assets/27abed39-7b57-4a7d-9447-854b4aa35de1" />
@@ -63,3 +58,8 @@ If the account creation option is presented as a prominent button instead of tex
 
 ## Remote Configuration
 
+Remote Configuration is used to implement the SignUp Text or Button A/B Test.
+
+Through Remote Configuration, we get a value that is either set to "True" or "False".
+
+If it is set to True, the text shows. Otherwise, the button shows.
