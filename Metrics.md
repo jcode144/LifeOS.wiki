@@ -1,132 +1,101 @@
 ## Happiness
-Measures how users feel about the product.
 
 ### Key Metrics
-- **User Satisfaction Score (CSAT)**  
-  Measures how satisfied users are with the app, typically via a rating (e.g., 1–5).
+- **% of Positive Feedback (5-Star Reviews)**  
+  The percentage of user ratings that are 5 stars, indicating strong satisfaction.
 
 - **Net Promoter Score (NPS)**  
   Measures how likely users are to recommend the app to others.
 
-- **App Store Ratings & Reviews**  
-  Reflects overall user sentiment and perceived value.
+- **Feature Satisfaction**  
+  Measures how satisfied users are with specific features of the app.
 
 ### How These Metrics Are Collected
-- In-app surveys after key actions or milestones  
-- Periodic feedback prompts (e.g., weekly/monthly check-ins)  
-- App store review scraping and sentiment analysis  
-- Email or push notification surveys  
+- Firebase Analytics for in-app feedback events and survey triggers  
+- App store ratings and review aggregation  
+- In-app surveys tied to feature usage events  
 
 
 ---
 
 ## Engagement
-Measures how actively users interact with the app.
 
 ### Key Metrics
-- **Daily Active Users (DAU)**  
-  Number of users who open the app daily.
+- **DAU (Daily Active Users)**  
+  Number of users who engage with the app each day.
 
-- **Session Length**  
-  Average time spent in the app per session.
+- **Average Session Duration**  
+  The average amount of time users spend in the app per session.
 
-- **Tasks/Habits Interactions per Day**  
-  Number of tasks completed or habits logged per user.
-
-- **Feature Usage Rate**  
-  Percentage of users using core features (tasks, habits, reminders).
-
-### What They Mean
-- High engagement indicates users find the app useful in their daily lives  
-- Low engagement may signal friction or lack of value
+- **Percentage of Users Who Interact with a Certain Feature (CTR)**  
+  The proportion of users who engage with a specific feature compared to total users.
 
 ### How These Metrics Are Collected
-- Event tracking (e.g., task_completed, habit_logged)  
-- Session tracking via analytics tools (Firebase, Mixpanel, Amplitude)  
-- Feature tagging to monitor usage frequency  
+- Firebase Analytics automatic tracking of active users (DAU)  
+- Session tracking via Firebase Analytics  
+- Custom event tracking (e.g., feature_click, task_interaction) to measure CTR  
 
 
 ---
 
 ## Adoption
-Measures how new users start using the product.
 
 ### Key Metrics
-- **New User Signups**  
-  Number of users creating accounts.
+- **Number of New Users per Week**  
+  Total count of new users signing up each week.
 
-- **Onboarding Completion Rate**  
-  Percentage of users who finish onboarding flow.
-
-- **Time to First Action**  
-  Time it takes for a user to complete their first task or habit.
-
-- **Feature Adoption Rate**  
-  Percentage of new users who use a core feature within their first session/day.
-
-### What They Mean
-- High adoption means onboarding is effective and intuitive  
-- Slow adoption indicates confusion or friction early on
+- **First Task and Habit Creation**  
+  Tracks whether new users create their first task or habit after onboarding.
 
 ### How These Metrics Are Collected
-- Funnel tracking (signup → onboarding → first task)  
-- Event logging for onboarding steps  
-- Timestamp comparisons for first meaningful action  
+- Firebase Analytics user acquisition and new user tracking  
+- Funnel tracking using Firebase events (signup → first task/habit)  
+- Custom events for first meaningful action  
 
 
 ---
 
 ## Retention
-Measures whether users come back over time.
 
 ### Key Metrics
-- **Day 1 / Day 7 / Day 30 Retention**  
-  Percentage of users returning after their first use.
+- **Retention Rate (Day 1, Day 7, Day 30)**  
+  Percentage of users who return to the app after their first use on specific days.
 
-- **Habit Streak Length / Consistency**  
-  Tracks how consistently users maintain habits.
+- **User Streak Length / Habit Consistency**  
+  Measures how consistently users maintain habits over time.
 
 - **Weekly Active Users (WAU) / Monthly Active Users (MAU)**  
-  Measures ongoing usage over time.
+  Number of users who engage with the app weekly or monthly.
 
-- **Churn Rate**  
-  Percentage of users who stop using the app.
-
-### What They Mean
-- Strong retention = long-term value and habit formation  
-- Poor retention = users are not integrating the app into daily life
+- **Churn Rate (Users Who Stop Using the App)**  
+  Percentage of users who stop using the app over a given period.
 
 ### How These Metrics Are Collected
-- Cohort analysis (tracking users over time)  
-- Login/session tracking  
-- Habit streak tracking from database  
-- Monitoring inactivity periods  
+- Firebase Analytics cohort and retention reports  
+- Event tracking for recurring habit activity  
+- Active user metrics (WAU/MAU) from Firebase dashboards  
+- Identifying churn via inactivity windows in Firebase data  
 
 
 ---
 
 ## Task Success
-Measures how effectively users accomplish their goals.
 
 ### Key Metrics
 - **Task Completion Rate**  
-  Percentage of tasks completed vs created.
-
-- **Overdue Task Rate**  
-  Percentage of tasks not completed by their due time.
+  Percentage of tasks that are completed by users.
 
 - **Time to Complete Tasks**  
-  Average time between task creation and completion.
+  The average time between task creation and completion.
 
-- **Error Rate / Failed Actions**  
-  Instances where users attempt but fail to complete an action.
+- **Error Rate**  
+  Frequency of errors users encounter when completing tasks.
 
-### What They Mean
-- High success = users are productive and achieving goals  
-- Low success = friction, poor UX, or unrealistic task management
+- **Drop-off Rate**  
+  Percentage of users who start but do not complete a task or workflow.
 
 ### How These Metrics Are Collected
-- Backend tracking of task states (created, completed, overdue)  
-- Timestamp comparisons for duration metrics  
-- Error logging and failed event tracking  
-- UI interaction tracking (e.g., abandoned flows)  
+- Firebase Analytics custom events (task_created, task_completed)  
+- Timestamp analysis using Firebase event data  
+- Error logging through Firebase Crashlytics / Analytics events  
+- Funnel analysis in Firebase to track drop-offs between steps  
