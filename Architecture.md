@@ -3,7 +3,8 @@ This page outlines the architecture of LifeOS, providing a clear overview of its
 
 ### Architecture Diagram
 The following diagram illustrates the overall architecture of the application, highlighting the relationships between key components and services.
-**(insert diagram here)**
+<img width="1000" height="800" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/e648731f-e90c-4ff7-94b6-60dc45041742" />
+
 
 ### Frontend Architecture
 
