@@ -75,7 +75,7 @@ This page provides an overview of the application’s database structure using F
 
   "completed_dates": "array<string>",
 
-  "completionrate": "double",
+  "completionratep": "double",
   "current_streak": "integer"
 }
 ```
@@ -93,6 +93,51 @@ This page provides an overview of the application’s database structure using F
 }
 ```
 
-### Fields and Data Types
+### Fields and Data Types (note-not all fields were used in the final app)
+
+**Users**
+* **email** *(string)* — User’s email address  
+* **display_name** *(string)* — Name shown in the UI  
+* **photo_url** *(string)* — Profile image URL/path  
+* **uid** *(string)* — Unique user ID (from Auth)  
+* **created_time** *(datetime)* — Account creation timestamp  
+* **tasks_created_count** *(integer)* — Total tasks created  
+* **habits_created_count** *(integer)* — Total habits created  
+* **golden_path_logged** *(boolean)* — Started onboarding flow  
+* **golden_path_completed** *(integer)* — Number of completions  
+* **is_profile_complete** *(boolean)* — Profile completion status  
+* **NPSlogin** *(integer)* — Tracks login count for NPS trigger  
+* **phone_number** *(string)* — User phone number  
+* **birthday** *(datetime)* — Date of birth  
+
+**Tasks**
+* **title** *(string)* — Task title  
+* **details** *(string)* — Task description  
+* **completed** *(boolean)* — Completion status  
+* **user** *(reference → users)* — Owner of the task  
+* **created** *(datetime)* — Creation timestamp  
+* **time_completed** *(datetime)* — When task was completed  
+* **due_time** *(datetime)* — Due date/time  
+* **notified_1hr** *(boolean)* — 1-hour reminder sent flag  
+* **energy_level** *(string)* — Effort level (low/medium/high)  
+* **category** *(string)* — Task grouping  
+* **is_essential** *(boolean)* — Marks priority/importance  
+
+**Habits**
+* **name** *(string)* — Habit name  
+* **description** *(string)* — Habit details  
+* **frequency** *(string)* — Recurrence (daily, weekly, etc.)  
+* **start_date** *(datetime)* — Tracking start date  
+* **created_at** *(datetime)* — Creation timestamp  
+* **user_ref** *(reference → users)* — Owner of the habit  
+* **completed_dates** *(array<string>)* — Dates completed  
+* **completionratep** *(double)* — Completion percentage  
+* **current_streak** *(integer)* — Consecutive completions  
+
+**NPS**
+* **user** *(reference → users)* — User providing feedback  
+* **rating** *(double)* — NPS score (0–10)  
+* **improvement** *(string)* — Suggested improvements  
+* **feedback** *(string)* — General comments  
 
 ### JSON Schema
