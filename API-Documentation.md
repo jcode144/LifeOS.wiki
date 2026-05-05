@@ -68,5 +68,5 @@ Full URL: ```https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-
 
 ---
 
-### Authentication:
+### Authentication
 API keys are hidden within a cloud function.
