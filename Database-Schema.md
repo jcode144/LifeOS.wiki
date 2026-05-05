@@ -93,7 +93,8 @@ This page provides an overview of the application’s database structure using F
 }
 ```
 
-### Fields and Data Types (note-not all fields were used in the final app)
+### Fields and Data Types
+(note-not all fields were used in the final app)
 
 **Users**
 * **email** *(string)* — User’s email address  
