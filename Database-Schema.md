@@ -3,6 +3,65 @@
 This page provides an overview of the application’s database structure using Firestore. Its purpose is to outline how data is organized, stored, and accessed across the system, supporting a clear understanding of collections, documents, and relationships. This serves as a reference for developers to maintain consistency, ensure data integrity, and support efficient querying, scalability, and future enhancements.
 
 ### Database Diagram
+```mermaid
+erDiagram
+
+    USERS {
+        string uid 
+        string email
+        string display_name
+        string photo_url
+        datetime created_time
+        int tasks_created_count
+        int habits_created_count
+        boolean golden_path_logged
+        int golden_path_completed
+        boolean is_profile_complete
+        int NPSlogin
+        string phone_number
+        datetime birthday
+    }
+
+    TASKS {
+        string id 
+        string title
+        string details
+        boolean completed
+        datetime created
+        datetime time_completed
+        datetime due_time
+        boolean notified_1hr
+        string energy_level
+        string category
+        boolean is_essential
+        string user 
+    }
+
+    HABITS {
+        string id 
+        string name
+        string description
+        string frequency
+        datetime start_date
+        datetime created_at
+        string user_ref 
+        array completed_dates
+        float completionratep
+        int current_streak
+    }
+
+    NPS {
+        string id 
+        string user 
+        float rating
+        string improvement
+        string feedback
+    }
+
+    USERS ||--o{ TASKS : creates
+    USERS ||--o{ HABITS : creates
+    USERS ||--o{ NPS : submits
+```
 
 ### Collections and Documents
 
