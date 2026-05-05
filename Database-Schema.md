@@ -142,3 +142,225 @@ This page provides an overview of the application’s database structure using F
 * **feedback** *(string)* — General comments  
 
 ### JSON Schema
+Below are the 305Soft JSON schemas for each collection.
+
+**Users Schema**
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Users",
+  "description": "Schema for user documents in Firestore",
+  "type": "object",
+  "properties": {
+    "created_time": {
+      "description": "The time when the user account was created",
+      "type": "string",
+      "format": "date-time"
+    },
+    "display_name": {
+      "description": "The display name of the user",
+      "type": "string"
+    },
+    "email": {
+      "description": "The email address of the user",
+      "type": "string",
+      "format": "email"
+    },
+    "photo_url": {
+      "description": "The URL of the user's profile photo",
+      "type": "string",
+      "format": "uri"
+    },
+    "uid": {
+      "description": "The unique identifier of the user",
+      "type": "string"
+    },
+    "tasks_created_count": {
+      "description": "Total number of tasks created by the user",
+      "type": "integer",
+      "minimum": 0
+    },
+    "habits_created_count": {
+      "description": "Total number of habits created by the user",
+      "type": "integer",
+      "minimum": 0
+    },
+    "golden_path_logged": {
+      "description": "Indicates if the user started the onboarding flow",
+      "type": "boolean"
+    },
+    "golden_path_completed": {
+      "description": "Number of times the onboarding flow was completed",
+      "type": "integer",
+      "minimum": 0
+    },
+    "is_profile_complete": {
+      "description": "Indicates if the user's profile is complete",
+      "type": "boolean"
+    },
+    "NPSlogin": {
+      "description": "Tracks login count for NPS trigger",
+      "type": "integer",
+      "minimum": 0
+    },
+    "phone_number": {
+      "description": "The user's phone number",
+      "type": "string"
+    },
+    "birthday": {
+      "description": "The user's date of birth",
+      "type": "string",
+      "format": "date-time"
+    }
+  },
+  "required": ["created_time", "display_name", "email", "uid"]
+}
+```
+
+**Tasks**
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Tasks",
+  "description": "Schema for task documents in Firestore",
+  "type": "object",
+  "properties": {
+    "title": {
+      "description": "The title of the task",
+      "type": "string"
+    },
+    "details": {
+      "description": "Detailed description of the task",
+      "type": "string"
+    },
+    "completed": {
+      "description": "Indicates if the task is completed",
+      "type": "boolean"
+    },
+    "user": {
+      "description": "Reference to the user who owns the task",
+      "type": "string"
+    },
+    "created": {
+      "description": "The time when the task was created",
+      "type": "string",
+      "format": "date-time"
+    },
+    "time_completed": {
+      "description": "The time when the task was completed",
+      "type": "string",
+      "format": "date-time"
+    },
+    "due_time": {
+      "description": "The due date and time of the task",
+      "type": "string",
+      "format": "date-time"
+    },
+    "notified_1hr": {
+      "description": "Indicates if a 1-hour reminder notification was sent",
+      "type": "boolean"
+    },
+    "energy_level": {
+      "description": "Energy level required for the task",
+      "type": "string"
+    },
+    "category": {
+      "description": "Category of the task",
+      "type": "string"
+    },
+    "is_essential": {
+      "description": "Indicates if the task is essential",
+      "type": "boolean"
+    }
+  },
+  "required": ["title", "user", "created"]
+}
+```
+
+**Habits**
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Habits",
+  "description": "Schema for habit documents in Firestore",
+  "type": "object",
+  "properties": {
+    "name": {
+      "description": "The name of the habit",
+      "type": "string"
+    },
+    "description": {
+      "description": "Description of the habit",
+      "type": "string"
+    },
+    "frequency": {
+      "description": "How often the habit occurs",
+      "type": "string"
+    },
+    "start_date": {
+      "description": "The date when the habit tracking starts",
+      "type": "string",
+      "format": "date-time"
+    },
+    "created_at": {
+      "description": "The time when the habit was created",
+      "type": "string",
+      "format": "date-time"
+    },
+    "user_ref": {
+      "description": "Reference to the user who owns the habit",
+      "type": "string"
+    },
+    "completed_dates": {
+      "description": "List of dates when the habit was completed",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "completionrate": {
+      "description": "Completion percentage of the habit",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "current_streak": {
+      "description": "Current streak of consecutive completions",
+      "type": "integer",
+      "minimum": 0
+    }
+  },
+  "required": ["name", "user_ref", "created_at"]
+}
+```
+
+**NPS**
+```
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NPS",
+  "description": "Schema for NPS feedback documents in Firestore",
+  "type": "object",
+  "properties": {
+    "user": {
+      "description": "Reference to the user providing feedback",
+      "type": "string"
+    },
+    "rating": {
+      "description": "NPS score given by the user",
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+    },
+    "improvement": {
+      "description": "Suggested improvements from the user",
+      "type": "string"
+    },
+    "feedback": {
+      "description": "Additional feedback from the user",
+      "type": "string"
+    }
+  },
+  "required": ["user", "rating"]
+}
+```
