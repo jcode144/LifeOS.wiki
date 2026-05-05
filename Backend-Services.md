@@ -31,7 +31,7 @@ These rules are set through FlutterFlow and Firebase.
 
 ```users```: Only tagged users can create, read, and write. No one can delete.
 
-```tasks``` and ```habits```: Only tagged users can create, read, write, and delete.
+```tasks```, ```habits```, and ```NPS```: Only tagged users can create, read, write, and delete.
 
 ---
 
