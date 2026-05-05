@@ -217,7 +217,7 @@ Below are the 305Soft JSON schemas for each collection.
 }
 ```
 
-**Tasks**
+**Tasks Schema**
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -277,7 +277,7 @@ Below are the 305Soft JSON schemas for each collection.
 }
 ```
 
-**Habits**
+**Habits Schema**
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
@@ -318,7 +318,7 @@ Below are the 305Soft JSON schemas for each collection.
         "type": "string"
       }
     },
-    "completionrate": {
+    "completionratep": {
       "description": "Completion percentage of the habit",
       "type": "number",
       "minimum": 0,
@@ -334,7 +334,7 @@ Below are the 305Soft JSON schemas for each collection.
 }
 ```
 
-**NPS**
+**NPS Schema**
 ```
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
