@@ -5,7 +5,7 @@ Within the app, the user is able to create tasks and habits, mark them as comple
 
 ## Wireframes
 
-<img width="1800" height="1200" alt="image" src="https://github.com/user-attachments/assets/a4bc7e60-081a-4958-9616-6a28ea1ca48d" />
+<img width="2000" height="800" alt="image" src="https://github.com/user-attachments/assets/a4bc7e60-081a-4958-9616-6a28ea1ca48d" />
 
 
 ## App Screen Flow
