@@ -271,8 +271,7 @@ Below are the 305Soft JSON schemas for each collection.
       "type": "string",
       "format": "date-time"
     }
-  },
-  "required": ["created_time", "display_name", "email", "uid"]
+  }
 }
 ```
 
@@ -331,8 +330,7 @@ Below are the 305Soft JSON schemas for each collection.
       "description": "Indicates if the task is essential",
       "type": "boolean"
     }
-  },
-  "required": ["title", "user", "created"]
+  }
 }
 ```
 
@@ -388,8 +386,7 @@ Below are the 305Soft JSON schemas for each collection.
       "type": "integer",
       "minimum": 0
     }
-  },
-  "required": ["name", "user_ref", "created_at"]
+  }
 }
 ```
 
@@ -419,7 +416,6 @@ Below are the 305Soft JSON schemas for each collection.
       "description": "Additional feedback from the user",
       "type": "string"
     }
-  },
-  "required": ["user", "rating"]
+  }
 }
 ```
