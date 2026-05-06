@@ -13,7 +13,7 @@ Welcome to the LifeOS wiki!
 ## Overview
 
 ### Purpose
-The purpose of this project is to develop an app that can be used to manage a user's tasks, habits, and potentially other aspects of the user's life. The idea of the app is to give the user the ability to manage their life responsibilities and tasks in one place, as opposed to managing these responsibilities across different platforms and services. The app will also provide notifications/reminders and progress metrics to keep the user engaged.
+The purpose of this project is to develop an app that can be used to manage a user's tasks, habits, and potentially other aspects of the user's life. The idea of the app is to give the user the ability to manage their life responsibilities and tasks in one place, as opposed to managing these responsibilities across different platforms and services. The app will also provide progress metrics and AI features to keep the user engaged.
 ### Description
 LifeOS is an app that will allow users to manage their tasks, habits, and (in the future) other responsibilities all in one place.
 ### Main Features
