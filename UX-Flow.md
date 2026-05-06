@@ -9,7 +9,7 @@ Within the app, the user is able to create tasks and habits, mark them as comple
 
 
 ## App Screen Flow
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/abb9c228-93f1-4a6f-b2bc-565f349dfc22" />
+<img width="1600" height="800" alt="image" src="https://github.com/user-attachments/assets/abb9c228-93f1-4a6f-b2bc-565f349dfc22" />
 
 ### Onboarding
 
