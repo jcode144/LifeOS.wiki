@@ -23,7 +23,6 @@ erDiagram
     }
 
     TASKS {
-        string id 
         string title
         string details
         boolean completed
@@ -38,7 +37,6 @@ erDiagram
     }
 
     HABITS {
-        string id 
         string name
         string description
         string frequency
@@ -51,7 +49,6 @@ erDiagram
     }
 
     NPS {
-        string id 
         string user 
         float rating
         string improvement
